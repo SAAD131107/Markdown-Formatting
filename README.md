@@ -1,2 +1,13 @@
 # Markdown-Formatting
 FORMATTING OF THE WORD
+1. AP
+2. ICT
+3. PF
+4. CALCULUS
+* PF
+* FE
+* ICT
+* IST
+**CALCULUS**
+  *ISLAMIAT*
+  
